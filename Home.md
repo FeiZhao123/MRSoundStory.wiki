@@ -4,4 +4,4 @@ MRSoundStory is a sharing story app.a music and some pictures can give you inspi
 
 # Any Problem?
 
-if you find some bugs or have advice,please contact us:1815515123@qq.com
+if you find some bugs or have advice,please contact us:christopherlisa2314@gmail.com
